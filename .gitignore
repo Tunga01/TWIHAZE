@@ -1,0 +1,26 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Production build outputs
+frontend/dist/
+dist/
+
+# Local environment configs
+.env
+**/ .env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Multer local image uploads
+backend/uploads/*
+!backend/uploads/.gitkeep
+
+# IDEs and system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
